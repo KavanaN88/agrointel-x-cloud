@@ -6,7 +6,6 @@
 
 `FastAPI` · `PostgreSQL + PostGIS` · `React + TypeScript` · `Docker` · `Sentinel-2`
 
-*Mini project, Dept. of CSE, SVCE (2026-2027)*
 
 </div>
 
